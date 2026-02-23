@@ -1,0 +1,11 @@
+const mongoose = require("mongoose")
+
+const foodSchema = mongoose.Schema({
+    dishname:String,
+    description :String,
+    price:Number,
+    category:String,
+    image:String
+})
+const FOODITEMS = mongoose.model("food",foodSchema)
+module.exports = FOODITEMS
